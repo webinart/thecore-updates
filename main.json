@@ -1,0 +1,14 @@
+{
+  "theme": "thecore",
+  "channel": "main",
+  "version": "1.0.1",
+  "package": "https://github.com/webinart/thecore-updates/releases/download/theme-main-v1.0.1/thecore-1.0.1-main.zip",
+  "details_url": "https://github.com/webinart/thecore-updates/releases/tag/theme-main-v1.0.1",
+  "source_branch": "main",
+  "manifest_url": "https://raw.githubusercontent.com/webinart/thecore-updates/theme-updates/main.json",
+  "requires_php": "",
+  "requires_wp": "",
+  "tested": "",
+  "sha256": "491c4f1913d5063fd8f4ed9bb8f47afe9ee0308370a5c076aef2273450fc340e",
+  "published_at": "2026-03-09T10:08:01Z"
+}
